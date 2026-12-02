@@ -91,6 +91,14 @@ function PassageBlock({passage,pack,id,listening=false}:{passage:Passage;pack:Le
   </article>;
 }
 
+const celebrationColors=["#63956b","#e9a887","#b9895e","#9278aa","#739f9b","#d9af55"];
+
+function Confetti() {
+  return <span className="confetti" aria-hidden="true">
+    {celebrationColors.map((color,index)=><motion.i key={color} style={{background:color}} initial={{opacity:1,x:0,y:0,rotate:0}} animate={{opacity:[1,1,0],x:(index-2.5)*20,y:[0,-(25+(index%3)*12),12],rotate:(index-2.5)*115}} transition={{duration:.7+index*.035,ease:"easeOut"}}/>)}
+  </span>;
+}
+
 const tabs=["Grammar","Vocabulary","Kanji","Reading","Listening"] as const;
 
 export function Lesson({level,slug}:{level:Level;slug:string}) {
@@ -128,7 +136,7 @@ export function Lesson({level,slug}:{level:Level;slug:string}) {
           {tab==="Kanji"&&<div>{kanji.length?kanji.map(entry=><KanjiBlock key={entry.id} entry={entry}/>):<p>Kanji for this starter unit will be added as the course expands.</p>}</div>}
           {tab==="Reading"&&<PassageBlock passage={content.reading} pack={pack} id={`reading-${group.id}`}/>}
           {tab==="Listening"&&<PassageBlock passage={content.listening} pack={pack} id={`listening-${group.id}`} listening/>}
-          {celebrate&&<motion.p className="congrats flex-row" role="status" initial={reduced?false:{scale:.96,opacity:0}} animate={{scale:1,opacity:1}}><PartyPopper size={19}/> Lesson complete. You earned 25 XP!</motion.p>}
+          {celebrate&&<motion.p className="congrats flex-row" role="status" initial={reduced?false:{scale:.96,opacity:0}} animate={{scale:1,opacity:1}}><PartyPopper size={19}/> Lesson complete. You earned 25 XP!{!reduced&&<Confetti/>}</motion.p>}
           <div className="flex-row">
             <Button variant={done?"secondary":"primary"} disabled={done} onClick={()=>{setProgress(p=>completeLesson(p,id,path));setCelebrate(true);}}><Check size={17}/>{done?"Lesson completed":"Mark lesson complete"}</Button>
             {done&&all[index+1]&&<Link className="btn primary" href={`/learn/${level}/${all[index+1][0]}`}>Next lesson</Link>}

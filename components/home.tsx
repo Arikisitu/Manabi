@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 import { BookOpen, CalendarDays, Check, ChevronRight, Clock3, Flame, GraduationCap, Layers3, Sparkles, Target, Zap } from "lucide-react";
 import { asset, levelDetails, levels } from "@/lib/paths";
 import { localDay, streak } from "@/lib/progress-state";
@@ -23,6 +24,26 @@ export function LevelCards() {
     })}
   </div>;
 }
+function XpCount({value}:{value:number}) {
+  const prior=useRef(0);
+  const [display,setDisplay]=useState(0);
+  useEffect(()=>{
+    const start=prior.current;
+    prior.current=value;
+    if(start===value||window.matchMedia("(prefers-reduced-motion: reduce)").matches){setDisplay(value);return;}
+    let frame=0;
+    const began=performance.now();
+    function tick(now:number) {
+      const part=Math.min(1,(now-began)/320);
+      setDisplay(Math.round(start+(value-start)*(1-(1-part)**3)));
+      if(part<1)frame=requestAnimationFrame(tick);
+    }
+    frame=requestAnimationFrame(tick);
+    return ()=>cancelAnimationFrame(frame);
+  },[value]);
+  return <><span aria-hidden="true">{display}</span><span className="sr-only">{value}</span></>;
+}
+
 export function Home() {
   const {progress} = useProgress();
   const xp = progress.days[localDay()]?.xp ?? 0;
@@ -44,13 +65,13 @@ export function Home() {
       </div>
       <div className="hero-art">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={asset("images/kyoto.webp")} srcSet={`${asset("images/kyoto-small.webp")} 780w, ${asset("images/kyoto.webp")} 1100w`} sizes="(max-width: 660px) 100vw, (max-width: 890px) 50vw, 42vw" alt="" fetchPriority="high" width="1100" height="524"/>
+        <img src={asset("images/kyoto.webp")} srcSet={`${asset("images/kyoto-small.webp")} 680w, ${asset("images/kyoto.webp")} 1100w`} sizes="(max-width: 660px) 100vw, (max-width: 890px) 50vw, 42vw" alt="" fetchPriority="high" width="1100" height="524"/>
         <div className="hero-stamp" aria-hidden="true" lang="ja"><span>日本語</span><small>にほんご</small></div>
       </div>
     </section>
     <section className="stats-grid" aria-label="Study stats">
-      <Link prefetch={false} className="stat-card" href="/progress"><span className="stat-icon stat-flame"><Flame size={22}/></span><span><small>Current streak</small><strong>{run} {run===1?"day":"days"}</strong></span><ChevronRight size={17} className="stat-chevron"/></Link>
-      <Link prefetch={false} className="stat-card" href="/progress"><span className="stat-icon stat-xp"><Zap size={22}/></span><span><small>Today’s XP</small><strong>{xp} <i>/ {progress.settings.goal} XP</i></strong></span><ChevronRight size={17} className="stat-chevron"/></Link>
+      <Link prefetch={false} className="stat-card" href="/progress"><span className={`stat-icon stat-flame ${run?"flame-lit":""}`}><Flame size={22}/></span><span><small>Current streak</small><strong>{run} {run===1?"day":"days"}</strong></span><ChevronRight size={17} className="stat-chevron"/></Link>
+      <Link prefetch={false} className="stat-card" href="/progress"><span className="stat-icon stat-xp"><Zap size={22}/></span><span><small>Today’s XP</small><strong><XpCount value={xp}/> <i>/ {progress.settings.goal} XP</i></strong></span><ChevronRight size={17} className="stat-chevron"/></Link>
       <Link prefetch={false} className="stat-card" href="/practice/flashcards"><span className="stat-icon stat-review"><Layers3 size={22}/></span><span><small>Flashcards due</small><strong>{reviews} <i>{reviews===1?"card":"cards"}</i></strong></span><ChevronRight size={17} className="stat-chevron"/></Link>
     </section>
     <section className="page-section" aria-labelledby="your-path">

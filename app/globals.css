@@ -330,3 +330,8 @@ details>summary{cursor:pointer;}
   .global-search input{width:100%;min-width:0;}
   .hero-actions .btn{font-size:.84rem;padding-inline:.64rem;min-height:2.65rem;}
 }
+.congrats { position:relative; }
+.confetti { position:absolute; inset:auto auto 50% 1.5rem; pointer-events:none; }
+.confetti i { position:absolute; left:0; top:0; width:.37rem; height:.55rem; border-radius:.1rem; }
+.flame-lit svg { transform-origin:center 70%; animation:flame-in 580ms ease-out; }
+@keyframes flame-in { 0%{transform:scale(.86) rotate(-9deg);} 56%{transform:scale(1.17) rotate(7deg);} 100%{transform:scale(1) rotate(0);} }

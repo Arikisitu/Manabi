@@ -35,7 +35,7 @@ export function AppProvider({children}:{children:ReactNode}) {
         navigator.serviceWorker.register(asset("sw.js"), {scope:asset("")}).catch(()=>{});
       }
     };
-    const timer=window.setTimeout(register,650);
+    const timer=window.setTimeout(register,1700);
     return ()=>{active=false;window.clearTimeout(timer);window.removeEventListener("storage",handle);};
   },[]);
   useEffect(()=>{
