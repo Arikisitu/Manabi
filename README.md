@@ -2,7 +2,7 @@
 
 Manabi is a free Japanese study site for English and Hinglish learners. It runs as a static export. Lessons, flashcards, and quizzes work without an account. Study history stays in the current browser and can be moved with a JSON backup.
 
-**[Open Manabi](https://arikisitu.github.io/yoututsu/manabi/)**
+**[Open Manabi](https://arikisitu.github.io/yoututsu/)**
 
 ## What’s included
 
@@ -53,16 +53,16 @@ The generated level packs in `content/` are committed. `npm run data` regenerate
 
 For a dedicated repository, use GitHub Actions as the Pages publishing source. The included workflow builds `out/` with the repository base path and publishes it. Set the push trigger to your default branch if your repository uses a branch name other than `manabi-source`.
 
-The `yoututsu` repository publishes from its existing primary branch. Manabi’s deployment lives under `manabi/`. Build with:
+The published Manabi site uses the root of the `main` branch. Editable source is on `manabi-source`. Build with:
 
 ```sh
-NEXT_PUBLIC_BASE_PATH=/yoututsu/manabi \
+NEXT_PUBLIC_BASE_PATH=/yoututsu \
 NEXT_PUBLIC_SITE_URL=https://arikisitu.github.io \
 NEXT_PUBLIC_SOURCE_URL=https://github.com/Arikisitu/yoututsu/tree/manabi-source \
 npm run build
 ```
 
-Copy the generated `out/` files to the publishing branch’s `manabi/` directory. The repository’s Jekyll configuration includes Next’s static and route data files so the other site can keep its existing publishing source.
+Publish the generated `out/` files at the publishing branch root, including `.nojekyll` for Next.js assets. To redirect bookmarks from the original Manabi subdirectory, run `NEXT_PUBLIC_BASE_PATH=/yoututsu npm run redirects` after building and before publishing.
 
 ## Licenses
 
