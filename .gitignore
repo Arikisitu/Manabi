@@ -1,0 +1,13 @@
+/node_modules/
+/.next/
+/out/
+/dist/
+/.cache/
+/artifacts/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+/public/data/
+/public/manifest.webmanifest
+/public/sitemap.xml
+/public/robots.txt
