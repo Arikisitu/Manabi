@@ -1,0 +1,5 @@
+:HL["/yoututsu/_next/static/css/85bb242b3abd6f59.css","style"]
+:HL["/yoututsu/images/mascot.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"mt0C1rVJBbmv30mgIrL7O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

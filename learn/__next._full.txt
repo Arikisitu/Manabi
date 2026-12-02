@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/layout-8db1fa458e6d9e56.js"
+4:I[5532,["500","$2","177","$3"],"AppProvider"]
+5:I[1607,["500","$2","177","$3"],"Shell"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/app/not-found-2ca557dc10fcc25a.js"
+9:I[8500,["500","$2","345","$8"],""]
+d:"static/chunks/726-c71811ce692c8709.js"
+e:"static/chunks/905-997ffa7c2476cf0b.js"
+f:"static/chunks/107-4ab4fae84d30fdf8.js"
+10:"static/chunks/469-cfda1681cc5e3155.js"
+11:"static/chunks/892-f69cbb8104228048.js"
+12:"static/chunks/340-bd37da5df5e6072e.js"
+13:"static/chunks/app/learn/page-d4cedba6b23c0610.js"
+14:I[5340,["500","$2","726","$d","905","$e","107","$f","469","$10","892","$11","340","$12","459","$13"],"Curriculum"]
+15:I[484,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[484,[],"$18"]
+1b:"MetadataBoundary"
+1c:I[484,[],"$1b"]
+1e:I[7123,[],"default",1]
+:HL["/yoututsu/_next/static/css/85bb242b3abd6f59.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{}],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"learn","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","learn",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/_next/static/css/85bb242b3abd6f59.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=JSON.parse(localStorage.getItem('manabi-v1')||'{}').settings?.theme; if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"panel empty","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This study page may have moved."}],["$","$L9",null,{"className":"btn primary","href":"/","children":"Back to overview"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"mt0C1rVJBbmv30mgIrL7O"}
+b:C
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24553e"}]]
+1f:I[6869,[],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Learning path · Manabi"}],["$","meta","1",{"name":"description","content":"Learn Japanese from kana through JLPT N1 with English and Hinglish lessons, flashcards, handwriting, and quizzes."}],["$","link","2",{"rel":"manifest","href":"/yoututsu/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","3",{"rel":"canonical","href":"https://arikisitu.github.io/yoututsu/learn/"}],["$","meta","4",{"property":"og:title","content":"Manabi · Learn Japanese"}],["$","meta","5",{"property":"og:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","6",{"property":"og:image","content":"https://arikisitu.github.io/yoututsu/images/og.png"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Manabi · Learn Japanese"}],["$","meta","10",{"name":"twitter:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","11",{"name":"twitter:image","content":"https://arikisitu.github.io/yoututsu/images/og.png"}],["$","link","12",{"rel":"icon","href":"/yoututsu/images/mark.svg"}],["$","link","13",{"rel":"apple-touch-icon","href":"/yoututsu/images/icon-192.png"}],["$","$L1f","14",{}]]
