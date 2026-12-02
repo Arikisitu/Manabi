@@ -1,69 +1,69 @@
+<div align="center">
+
+<img src="https://arikisitu.github.io/Manabi/images/mark.svg" width="72" height="72" alt="Manabi logo">
+
 # Manabi 学び
 
-Manabi is a free Japanese study site for English and Hinglish learners. It runs as a static export. Lessons, flashcards, and quizzes work without an account. Study history stays in the current browser and can be moved with a JSON backup.
+**Learn Japanese at your own pace, in English and Hinglish.**
 
-**[Open Manabi](https://arikisitu.github.io/yoututsu/)**
+Start with hiragana, work through the N5 course, and explore JLPT N4–N1 starter lessons. Manabi is free, open source, and works without an account.
 
-## What’s included
+[**Open Manabi**](https://arikisitu.github.io/Manabi/) · [Start your first lesson](https://arikisitu.github.io/Manabi/learn/n5/first-hello/) · [Take the placement test](https://arikisitu.github.io/Manabi/placement/)
 
-- N5 foundations with 30 lessons, 779 vocabulary entries, 100 kanji, and 45 original grammar explanations.
-- Starter units for N4 through N1. Each level has a short JLPT-style practice set.
-- Hiragana and katakana charts with stroke order, tracing, typing, matching, and a timed quiz.
-- FSRS flashcards, bilingual dictionary search, adaptive placement, listening and reading practice, sentence building, and verb conjugation.
-- Local XP, streaks, activity calendar, accuracy, achievements, and offline level downloads.
+<a href="https://arikisitu.github.io/Manabi/"><img src="https://raw.githubusercontent.com/Arikisitu/Manabi/manabi-source/docs/screenshots/01-overview.png" width="960" alt="Manabi dashboard showing the JLPT learning path, study stats, and placement test"></a>
 
-The placement recommendation and mock scores describe performance on Manabi’s practice questions. The advanced paths are still being expanded. Japanese audio requires a Japanese speech voice installed on the device. The listening activities offer transcripts when a voice is unavailable.
+[Mobile layout](https://github.com/Arikisitu/Manabi/blob/manabi-source/docs/screenshots/08-mobile-overview.png) · [Bilingual lesson](https://github.com/Arikisitu/Manabi/blob/manabi-source/docs/screenshots/02-bilingual-lesson.png) · [Kana studio](https://github.com/Arikisitu/Manabi/blob/manabi-source/docs/screenshots/03-kana-studio.png)
 
-## Screenshots
+</div>
 
-See [desktop](docs/screenshots/01-overview.png), [lesson](docs/screenshots/02-bilingual-lesson.png), [kana](docs/screenshots/03-kana-studio.png), and [mobile](docs/screenshots/08-mobile-overview.png).
+## What you can study
+
+| Start here | What you’ll find |
+| --- | --- |
+| [Kana studio](https://arikisitu.github.io/Manabi/kana/) | Hiragana and katakana charts, animated stroke order, handwriting practice, and quick drills. |
+| [JLPT N5](https://arikisitu.github.io/Manabi/learn/n5/) | 30 lessons, 779 bilingual vocabulary entries, 100 kanji, and 45 grammar patterns. |
+| [JLPT N4–N1](https://arikisitu.github.io/Manabi/learn/) | A starter unit and a short JLPT-style practice test at each level. |
+| [Practice](https://arikisitu.github.io/Manabi/practice/) | FSRS flashcards, conjugation, sentence building, matching, typing, and listening. |
+| [Dictionary](https://arikisitu.github.io/Manabi/dictionary/) | Search by Japanese, romaji, English, or Hinglish. |
+
+Switch between English, Hinglish, and both from the study toolbar. Your XP, streaks, and progress stay on your device. Under [Settings](https://arikisitu.github.io/Manabi/settings/), you can download a level for offline study or export your progress as a JSON backup. Listening exercises offer transcripts when your device has no Japanese speech voice.
 
 ## Run locally
 
-Requires Node.js 24 and npm.
+Requires Node.js 24 and npm. The editable source lives on [`manabi-source`](https://github.com/Arikisitu/Manabi/tree/manabi-source).
 
 ```sh
+git clone --branch manabi-source https://github.com/Arikisitu/Manabi.git
+cd Manabi
 npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. For a production export and offline testing, run `npm run build` followed by `node scripts/serve-export.mjs`. The server prints the test URL.
+Open [localhost:3000](http://localhost:3000/). The app uses Next.js, TypeScript, and a static export.
 
-## Content and checks
+| Command | Purpose |
+| --- | --- |
+| `npm run validate` | Validate course data and source references. |
+| `npm test` | Test progress storage, answer checking, and review scheduling. |
+| `npm run build` | Generate the static site in `out/`. |
+| `npm run qa` | Check the static build in Chromium and capture screenshots. |
 
-```sh
-npm run validate
-npm test
-npm run check
-npm run build
-npm run qa
-```
+## Deploy
 
-Browser QA uses Chromium and defaults to `/usr/bin/chromium`. Set `CHROMIUM_PATH` for a different executable. QA serves the exported site and records screenshots in `artifacts/`. Build and test with the same `NEXT_PUBLIC_BASE_PATH` when checking a subpath.
-
-The generated level packs in `content/` are committed. `npm run data` regenerates them and the KanjiVG stroke paths from the source versions in `scripts/import-data.mjs`. OpenJLPT supplies licensed snapshots of JMdict, KANJIDIC2, Jonathan Waller’s level assignments, and Tatoeba. The importer selects needed fields, applies original bilingual glosses, and includes Tatoeba examples with prepared Hinglish translations. See [CONTRIBUTING.md](CONTRIBUTING.md) for the monthly data refresh and editorial workflow.
-
-## Deploy to Vercel
-
-1. Import the Manabi source branch or a repository containing this source into a Vercel Hobby project.
-2. Use the supplied `vercel.json` and set `NEXT_PUBLIC_SITE_URL` to the project origin so canonical and sitemap URLs match.
-3. Deploy. Visit the home page and a lesson URL directly to check static routing.
-
-## Deploy to GitHub Pages
-
-For a dedicated repository, use GitHub Actions as the Pages publishing source. The included workflow builds `out/` with the repository base path and publishes it. Set the push trigger to your default branch if your repository uses a branch name other than `manabi-source`.
-
-The published Manabi site uses the root of the `main` branch. Editable source is on `manabi-source`. Build with:
+The live site publishes the static build from `main` through GitHub Pages. Build the Pages export from the source branch using the case-sensitive project path.
 
 ```sh
-NEXT_PUBLIC_BASE_PATH=/yoututsu \
-NEXT_PUBLIC_SITE_URL=https://arikisitu.github.io \
-NEXT_PUBLIC_SOURCE_URL=https://github.com/Arikisitu/yoututsu/tree/manabi-source \
+export NEXT_PUBLIC_BASE_PATH=/Manabi
+export NEXT_PUBLIC_SITE_URL=https://arikisitu.github.io
+export NEXT_PUBLIC_SOURCE_URL=https://github.com/Arikisitu/Manabi/tree/manabi-source
 npm run build
+npm run redirects
 ```
 
-Publish the generated `out/` files at the publishing branch root, including `.nojekyll` for Next.js assets. To redirect bookmarks from the original Manabi subdirectory, run `NEXT_PUBLIC_BASE_PATH=/yoututsu npm run redirects` after building and before publishing.
+Publish the contents of `out/` at the root of `main`, including `.nojekyll`. For a separate repository using GitHub Actions as its Pages source, use the [included workflow](https://github.com/Arikisitu/Manabi/blob/manabi-source/.github/workflows/pages.yml). For Vercel, import the source branch, use [`vercel.json`](https://github.com/Arikisitu/Manabi/blob/manabi-source/vercel.json), and set `NEXT_PUBLIC_SITE_URL` to your deployment origin.
 
-## Licenses
+## Contributing and credits
 
-Application code is MIT. Original Manabi study content is CC BY-SA 4.0. Each bundled dataset retains its license and attribution. See [data attribution](content/SOURCES.md) and the app’s Credits page.
+Corrections to Japanese readings, English and Hinglish explanations, and practice questions are welcome. [Contribution guide](https://github.com/Arikisitu/Manabi/blob/manabi-source/CONTRIBUTING.md)
+
+The code is MIT licensed. Original Manabi study material is CC BY-SA 4.0, and imported datasets retain their own licenses. [License](https://github.com/Arikisitu/Manabi/blob/manabi-source/LICENSE) · [Data sources](https://github.com/Arikisitu/Manabi/blob/manabi-source/content/SOURCES.md) · [Credits on Manabi](https://arikisitu.github.io/Manabi/credits/)

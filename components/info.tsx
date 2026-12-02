@@ -16,6 +16,7 @@ const resources = [
   {name:"Wotaku learning directory",type:"Resource directory",url:"https://wotaku.wiki/japan/language",description:"The resource directory that informed this list. Browse its learning sections by topic."},
 ];
 const repo=process.env.NEXT_PUBLIC_SOURCE_URL||"";
+const liveSite="https://arikisitu.github.io/Manabi/";
 
 export function InfoPage({section}:{section:"resources"|"credits"|"about"|"roadmap"}) {
   if(section==="resources") return <><PageHead eyebrow="Study outside Manabi" title="Free Japanese resources" description="Use these official links for kana, grammar, reading, and immersion."/>
@@ -29,8 +30,28 @@ export function InfoPage({section}:{section:"resources"|"credits"|"about"|"roadm
       <section className="panel"><h2>Manabi material</h2><p>Original lesson text, Hinglish drafts, quizzes, and illustrations are shared under CC BY-SA 4.0. The application code is MIT licensed. Dictionary glosses and lesson drafts are open for native-speaker review.</p><p><a className="link-text" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a className="link-text" href="https://opensource.org/license/mit">MIT</a>{repo&&<> · <a className="link-text" href={repo}>Source files on GitHub</a></>}</p></section>
     </div></>;
   if(section==="roadmap") return <><PageHead eyebrow="Curriculum coverage" title="Roadmap" description="See what you can study today and where the course will expand."/><div className="stack narrow"><section className="panel"><h2>N5 foundations</h2><p>Six units with original bilingual lessons, core vocabulary and kanji, plus reading and listening practice.</p><p><Link className="link-text" href="/learn/n5">View the N5 course</Link></p></section><section className="panel"><h2>N4–N1 starter units</h2><p>Each level has a starter unit and a short mock practice set. The full courses and larger question banks are planned.</p></section><section className="panel"><h2>Content review</h2><p>English and Hinglish drafts are open for correction. Additional examples and native-speaker review are priorities.</p></section></div></>;
-  return <><PageHead eyebrow="Manabi 学び" title="Made for independent learners" description="Learn Japanese through English or Hinglish at a pace that fits your day."/>
-    <div className="layout-two"><section className="panel stack"><h2 className="flex-row"><HeartHandshake size={23}/> Always free</h2><p>Every feature is available without an account, ads, or a subscription. Your progress is saved in this browser. You can export it any time.</p><p>Manabi is an independent study project. Its JLPT-style tests are practice sets and its placement result is a suggested study level.</p><div className="flex-row"><Link className="btn primary" href="/learn"><BookOpen size={17}/> Start learning</Link>{repo&&<a className="btn secondary" href={repo}><Github size={17}/> Contribute on GitHub</a>}</div></section>
-      <section className="panel empty"><img src={asset("images/mascot.svg")} alt=""/><h2>See you in class</h2><p lang="ja">またね！</p></section></div>
+  return <>
+    <PageHead eyebrow="Manabi 学び" title="About Manabi" description="A free Japanese study space for learners who want clear explanations in English and Hinglish."/>
+    <div className="layout-two">
+      <section className="panel stack">
+        <h2 className="flex-row"><HeartHandshake size={23}/>Learn at your own pace</h2>
+        <p>Start with hiragana and katakana, build a foundation through the N5 course, and explore starter units for N4 through N1. Trace characters, review vocabulary with spaced repetition, and check your understanding with short quizzes.</p>
+        <p>Study without an account, ads, or a subscription. Progress stays in this browser. You can download a level for offline study and export a backup whenever you like.</p>
+        <div>
+          <h3>Official website</h3>
+          <a className="link-text flex-row" href={liveSite}>arikisitu.github.io/Manabi <ExternalLink size={16} aria-hidden="true"/></a>
+        </div>
+        <div className="flex-row">
+          <Link className="btn primary" href="/learn"><BookOpen size={17}/>Start learning</Link>
+          {repo&&<a className="btn secondary" href={repo}><Github size={17}/>Contribute on GitHub</a>}
+        </div>
+      </section>
+      <section className="panel empty">
+        <img src={asset("images/mascot.svg")} alt=""/>
+        <h2>Find your starting level</h2>
+        <p>Take a short placement test to get a suggested study path.</p>
+        <Link className="link-text" href="/placement">Take the placement test</Link>
+      </section>
+    </div>
   </>;
 }
