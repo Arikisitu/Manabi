@@ -1,0 +1,9 @@
+# Include Next.js assets and route data under the Manabi subdirectory.
+include:
+  - .htaccess
+  - _next
+  - _not-found
+  - _global-error
+  - "_buildManifest.js"
+  - "_ssgManifest.js"
+  - "__next.*.txt"
