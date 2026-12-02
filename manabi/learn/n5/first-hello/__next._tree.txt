@@ -1,5 +1,7 @@
-:HL["/yoututsu/manabi/_next/static/css/beb39c08fabf2f7b.css","style"]
+:HL["/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","style"]
 :HL["/yoututsu/manabi/_next/static/css/f7fb5e36ecd66484.css","style"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"slug","t":"c","k":"learn/n5/first-hello","s":["_not-found","_global-error"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"pTl9qh0pOj82l5KKvZmWk","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"lesson","t":"d","k":"first-hello","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"level","t":"d","k":"n5","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"learn","h":96,"c":"$Q2"}]]
+0:{"b":"iDaQy7dJaS22eDDZlwaRx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

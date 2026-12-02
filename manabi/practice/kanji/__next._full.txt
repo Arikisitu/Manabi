@@ -5,29 +5,35 @@
 5:I[1607,["500","$2","177","$3"],"Shell"]
 6:I[7121,[],""]
 7:I[4581,[],""]
-8:"static/chunks/726-c71811ce692c8709.js"
-9:"static/chunks/255-40553b672246723c.js"
-a:"static/chunks/892-758e537571eee27b.js"
-b:"static/chunks/app/%5B...slug%5D/page-bafeeee666545889.js"
-c:I[8500,["500","$2","726","$8","255","$9","892","$a","48","$b"],""]
-11:I[484,[],"OutletBoundary"]
-12:"$Sreact.suspense"
-14:"ViewportBoundary"
-15:I[484,[],"$14"]
-17:"MetadataBoundary"
-18:I[484,[],"$17"]
-1a:I[7123,[],"default",1]
-:HL["/yoututsu/manabi/_next/static/css/beb39c08fabf2f7b.css","style"]
+8:"static/chunks/app/not-found-2ca557dc10fcc25a.js"
+9:I[8500,["500","$2","345","$8"],""]
+f:I[484,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[484,[],"$12"]
+15:"MetadataBoundary"
+16:I[484,[],"$15"]
+18:I[7123,[],"default",1]
+:HL["/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","style"]
 :HL["/yoututsu/manabi/_next/static/css/f7fb5e36ecd66484.css","style"]
-e:X
-f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L10",[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/f7fb5e36ecd66484.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
-d:[["children",{"s":{"n":"slug","t":"c","k":"practice/kanji","s":["_not-found","_global-error"]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
-0:{"P":null,"c":["","practice","kanji",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/beb39c08fabf2f7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=JSON.parse(localStorage.getItem('manabi-v1')||'{}').settings?.theme; if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"panel empty","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This study page may have moved."}],["$","$Lc",null,{"className":"btn primary","href":"/","children":"Back to overview"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pTl9qh0pOj82l5KKvZmWk"}
-1b:I[3107,["500","$2","726","$8","255","$9","892","$a","48","$b"],"Loading"]
-1c:I[5674,["500","$2","726","$8","255","$9","892","$a","48","$b"],"PracticeQuery"]
-e:C
-10:["$","$12",null,{"fallback":["$","$L1b",null,{}],"children":["$","$L1c",null,{"mode":"kanji"}]}]
-16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24553e"}]]
-1d:I[6869,[],"IconMark"]
-13:null
-19:[["$","title","0",{"children":"Kanji readings · Manabi"}],["$","meta","1",{"name":"description","content":"Learn Japanese from kana through JLPT N1 with English and Hinglish lessons, flashcards, handwriting, and quizzes."}],["$","link","2",{"rel":"manifest","href":"/yoututsu/manabi/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","3",{"rel":"canonical","href":"https://arikisitu.github.io/yoututsu/manabi/practice/kanji/"}],["$","meta","4",{"property":"og:title","content":"Manabi · Learn Japanese"}],["$","meta","5",{"property":"og:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","6",{"property":"og:image","content":"https://arikisitu.github.io/yoututsu/manabi/images/og.png"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Manabi · Learn Japanese"}],["$","meta","10",{"name":"twitter:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","11",{"name":"twitter:image","content":"https://arikisitu.github.io/yoututsu/manabi/images/og.png"}],["$","link","12",{"rel":"icon","href":"/yoututsu/manabi/images/mark.svg"}],["$","link","13",{"rel":"apple-touch-icon","href":"/yoututsu/manabi/images/icon-192.png"}],["$","$L1d","14",{}]]
+b:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Le",[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/f7fb5e36ecd66484.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":{"n":"mode","t":"d","k":"kanji","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qd"}]]
+a:[["children",{"s":"practice","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","practice","kanji",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=JSON.parse(localStorage.getItem('manabi-v1')||'{}').settings?.theme; if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"panel empty","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This study page may have moved."}],["$","$L9",null,{"className":"btn primary","href":"/","children":"Back to overview"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"iDaQy7dJaS22eDDZlwaRx"}
+19:"static/chunks/726-c71811ce692c8709.js"
+1a:"static/chunks/905-997ffa7c2476cf0b.js"
+1b:"static/chunks/107-463eb6194f31f3f6.js"
+1c:"static/chunks/469-cfda1681cc5e3155.js"
+1d:"static/chunks/514-c966b3dc92e55818.js"
+1e:"static/chunks/224-8683ff7f60a4045a.js"
+1f:"static/chunks/690-11b186d8da31fbfa.js"
+20:"static/chunks/app/practice/%5Bmode%5D/page-5aa2c00ec863f986.js"
+21:I[3107,["500","$2","726","$19","905","$1a","107","$1b","469","$1c","514","$1d","224","$1e","690","$1f","202","$20"],"Loading"]
+22:I[8933,["500","$2","726","$19","905","$1a","107","$1b","469","$1c","514","$1d","224","$1e","690","$1f","202","$20"],"PracticeQuery"]
+b:C
+e:["$","$10",null,{"fallback":["$","$L21",null,{}],"children":["$","$L22",null,{"mode":"kanji"}]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24553e"}]]
+23:I[6869,[],"IconMark"]
+11:null
+17:[["$","title","0",{"children":"Kanji readings · Manabi"}],["$","meta","1",{"name":"description","content":"Learn Japanese from kana through JLPT N1 with English and Hinglish lessons, flashcards, handwriting, and quizzes."}],["$","link","2",{"rel":"manifest","href":"/yoututsu/manabi/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","3",{"rel":"canonical","href":"https://arikisitu.github.io/yoututsu/manabi/practice/kanji/"}],["$","meta","4",{"property":"og:title","content":"Manabi · Learn Japanese"}],["$","meta","5",{"property":"og:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","6",{"property":"og:image","content":"https://arikisitu.github.io/yoututsu/manabi/images/og.png"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Manabi · Learn Japanese"}],["$","meta","10",{"name":"twitter:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","11",{"name":"twitter:image","content":"https://arikisitu.github.io/yoututsu/manabi/images/og.png"}],["$","link","12",{"rel":"icon","href":"/yoututsu/manabi/images/mark.svg"}],["$","link","13",{"rel":"apple-touch-icon","href":"/yoututsu/manabi/images/icon-192.png"}],["$","$L23","14",{}]]

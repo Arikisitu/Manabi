@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/layout-cc73e4b795d1f7c6.js"
+4:I[5532,["500","$2","177","$3"],"AppProvider"]
+5:I[1607,["500","$2","177","$3"],"Shell"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/107-463eb6194f31f3f6.js"
+9:"static/chunks/app/roadmap/page-392c305e5426e7be.js"
+a:I[8500,["500","$2","107","$8","329","$9"],""]
+11:I[3107,["500","$2","107","$8","329","$9"],"PageHead"]
+12:I[484,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[484,[],"$16"]
+18:"MetadataBoundary"
+19:I[484,[],"$18"]
+1a:I[6869,[],"IconMark"]
+:HL["/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"eyebrow":"Curriculum coverage","title":"Roadmap","description":"See what you can study today and where the course will expand."}],["$","div",null,{"className":"stack narrow","children":[["$","section",null,{"className":"panel","children":[["$","h2",null,{"children":"N5 foundations"}],["$","p",null,{"children":"Six units with original bilingual lessons, core vocabulary and kanji, plus reading and listening practice."}],["$","p",null,{"children":["$","$La",null,{"className":"link-text","href":"/learn/n5","children":"View the N5 course"}]}]]}],["$","section",null,{"className":"panel","children":[["$","h2",null,{"children":"N4–N1 starter units"}],["$","p",null,{"children":"Each level has a starter unit and a short mock practice set. The full courses and larger question banks are planned."}]]}],["$","section",null,{"className":"panel","children":[["$","h2",null,{"children":"Content review"}],["$","p",null,{"children":"English and Hinglish drafts are open for correction. Additional examples and native-speaker review are priorities."}]]}]]}]],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$c"}}]]
+d:[["children",{"s":"roadmap","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=JSON.parse(localStorage.getItem('manabi-v1')||'{}').settings?.theme; if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","section",null,{"className":"panel empty","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This study page may have moved."}],["$","$La",null,{"className":"btn primary","href":"/","children":"Back to overview"}]]}],[]]}]}]}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24553e"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Roadmap · Manabi"}],["$","meta","1",{"name":"description","content":"Learn Japanese from kana through JLPT N1 with English and Hinglish lessons, flashcards, handwriting, and quizzes."}],["$","link","2",{"rel":"manifest","href":"/yoututsu/manabi/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://arikisitu.github.io/yoututsu/manabi/roadmap/"}],["$","meta","4",{"property":"og:title","content":"Manabi · Learn Japanese"}],["$","meta","5",{"property":"og:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","6",{"property":"og:image","content":"https://arikisitu.github.io/yoututsu/manabi/images/og.png"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Manabi · Learn Japanese"}],["$","meta","10",{"name":"twitter:description","content":"Japanese lessons and practice in English and Hinglish."}],["$","meta","11",{"name":"twitter:image","content":"https://arikisitu.github.io/yoututsu/manabi/images/og.png"}],["$","link","12",{"rel":"icon","href":"/yoututsu/manabi/images/mark.svg"}],["$","link","13",{"rel":"apple-touch-icon","href":"/yoututsu/manabi/images/icon-192.png"}],["$","$L1a","14",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$c"}},"a":"$@1c","u":"$@1d","b":"iDaQy7dJaS22eDDZlwaRx"}
+14:null
+c:300
+1d:true
+c:C
+1c:0
+e:"$undefined"
+b:"$undefined"
+1b:"$undefined"
+15:"$undefined"
