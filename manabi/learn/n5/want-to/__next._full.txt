@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"static/chunks/500-fc3b64d9ff4a32a7.js"
-3:"static/chunks/app/layout-cc73e4b795d1f7c6.js"
+3:"static/chunks/app/layout-ebba47552927245b.js"
 4:I[5532,["500","$2","177","$3"],"AppProvider"]
 5:I[1607,["500","$2","177","$3"],"Shell"]
 6:I[7121,[],""]
@@ -14,20 +14,20 @@
 16:"MetadataBoundary"
 17:I[484,[],"$16"]
 19:I[7123,[],"default",1]
-:HL["/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","style"]
+:HL["/yoututsu/manabi/_next/static/css/3b4af62952eb6510.css","style"]
 :HL["/yoututsu/manabi/_next/static/css/f7fb5e36ecd66484.css","style"]
 b:X
 e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lf",[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/f7fb5e36ecd66484.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
 d:[["children",{"s":{"n":"lesson","t":"d","k":"want-to","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qe"}]]
 c:[["children",{"s":{"n":"level","t":"d","k":"n5","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qd"}]]
 a:[["children",{"s":"learn","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","learn","n5","want-to",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/780c3f3f9843a768.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=JSON.parse(localStorage.getItem('manabi-v1')||'{}').settings?.theme; if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"panel empty","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This study page may have moved."}],["$","$L9",null,{"className":"btn primary","href":"/","children":"Back to overview"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"iDaQy7dJaS22eDDZlwaRx"}
+0:{"P":null,"c":["","learn","n5","want-to",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yoututsu/manabi/_next/static/css/3b4af62952eb6510.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=JSON.parse(localStorage.getItem('manabi-v1')||'{}').settings?.theme; if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"panel empty","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This study page may have moved."}],["$","$L9",null,{"className":"btn primary","href":"/","children":"Back to overview"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"4TAF5_w48ILsoZm-6nbqi"}
 1a:"static/chunks/726-c71811ce692c8709.js"
 1b:"static/chunks/905-997ffa7c2476cf0b.js"
-1c:"static/chunks/107-463eb6194f31f3f6.js"
+1c:"static/chunks/107-a482bf0d48a8fbff.js"
 1d:"static/chunks/469-cfda1681cc5e3155.js"
-1e:"static/chunks/892-a23d596fea2284e1.js"
-1f:"static/chunks/340-60315e1fd69eb0f1.js"
+1e:"static/chunks/892-f69cbb8104228048.js"
+1f:"static/chunks/340-bd37da5df5e6072e.js"
 20:"static/chunks/app/learn/%5Blevel%5D/%5Blesson%5D/page-7264714f60b0ab28.js"
 21:I[5340,["500","$2","726","$1a","905","$1b","107","$1c","469","$1d","892","$1e","340","$1f","273","$20"],"Lesson"]
 b:C
