@@ -1,9 +1,9 @@
 {
-  "id": "/yoututsu/",
+  "id": "/Manabi/",
   "name": "Manabi · Learn Japanese",
   "short_name": "Manabi",
-  "start_url": "/yoututsu/",
-  "scope": "/yoututsu/",
+  "start_url": "/Manabi/",
+  "scope": "/Manabi/",
   "description": "Learn Japanese in English and Hinglish.",
   "display": "standalone",
   "background_color": "#f7f8f4",
@@ -11,13 +11,13 @@
   "lang": "en",
   "icons": [
     {
-      "src": "/yoututsu/images/icon-192.png",
+      "src": "/Manabi/images/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/yoututsu/images/icon-512.png",
+      "src": "/Manabi/images/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

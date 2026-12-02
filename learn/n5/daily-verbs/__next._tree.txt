@@ -1,7 +1,7 @@
-:HL["/yoututsu/_next/static/css/85bb242b3abd6f59.css","style"]
-:HL["/yoututsu/_next/static/css/d4e1d67358a8e287.css","style"]
+:HL["/Manabi/_next/static/css/ddd0ec43d8dc7b99.css","style"]
+:HL["/Manabi/_next/static/css/866491ad7a02c2ed.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"lesson","t":"d","k":"daily-verbs","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"level","t":"d","k":"n5","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"learn","h":96,"c":"$Q2"}]]
-0:{"b":"mt0C1rVJBbmv30mgIrL7O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Wt-k7ePyVrKTV7ntBZfHW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,4 +1,4 @@
-:HL["/yoututsu/_next/static/css/85bb242b3abd6f59.css","style"]
+:HL["/Manabi/_next/static/css/ddd0ec43d8dc7b99.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"practice","h":96,"c":"$Q2"}]]
-0:{"b":"mt0C1rVJBbmv30mgIrL7O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Wt-k7ePyVrKTV7ntBZfHW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
